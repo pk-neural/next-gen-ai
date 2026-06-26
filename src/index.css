@@ -1,0 +1,5 @@
+/* Reset root to full-width — all design tokens live in styles/globals.css */
+#root {
+  width: 100%;
+  min-height: 100svh;
+}
